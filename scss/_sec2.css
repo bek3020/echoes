@@ -1,0 +1,98 @@
+@charset "UTF-8";
+.trust {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.trust .trust-title {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 40px;
+}
+
+.trust .trust-title span {
+  color: #9a6bff;
+  position: relative;
+}
+
+.trust .trust-title span::after {
+  content: "✦";
+  color: #9a6bff;
+  margin-left: 4px;
+}
+
+.trust .trust-podcasts {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.trust .trust-podcasts img {
+  width: 120px;
+  height: 120px;
+  border-radius: 12px;
+  object-fit: cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.trust .trust-podcasts img:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(154, 107, 255, 0.5);
+}
+
+.trust .trust-stats {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.trust .trust-stats .stat {
+  max-width: 220px;
+}
+
+.trust .trust-stats .stat h3 {
+  font-size: 48px;
+  font-weight: 800;
+  color: #9a6bff;
+  margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+.trust .trust-stats .stat p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.trust .trust-stats .stat p span {
+  opacity: 0.6;
+  font-size: 12px;
+}
+
+.trust .trust-stats .stat:hover h3 {
+  color: #fff;
+}
+
+.trust .trust-partners {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.trust .trust-partners img {
+  max-height: 45px;
+  filter: grayscale(100%);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.trust .trust-partners img:hover {
+  filter: grayscale(0);
+  transform: scale(1.1);
+}

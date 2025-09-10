@@ -1,0 +1,115 @@
+section.accompagnement {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+  color: #fff;
+
+  .title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+
+    span {
+      color: #a855f7;
+      position: relative;
+
+      &::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -3px;
+        width: 100%;
+        height: 6px;
+        background: #a855f7;
+        border-radius: 4px;
+        opacity: 0.4;
+      }
+    }
+  }
+
+  .block {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    border-radius: 1rem;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    background: linear-gradient(145deg, #0f1119, #11121a);
+
+    .left {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+
+      h3 {
+        font-size: 1.6rem;
+        margin-bottom: 1rem;
+
+        span {
+          font-size: 1rem;
+          font-weight: normal;
+          color: #bbb;
+        }
+      }
+
+      p {
+        margin-bottom: 1.5rem;
+        color: #bbb;
+      }
+
+      .btn {
+        background: #a855f7;
+        color: #fff;
+        border: none;
+        padding: 0.6rem 1.5rem;
+        border-radius: 2rem;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+
+        &:hover {
+          background: lighten(#a855f7, 10%);
+        }
+      }
+    }
+
+    .right {
+      flex: 2;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+
+      .card {
+        background: #1a1b25;
+        border-radius: 0.75rem;
+        padding: 1rem;
+        transition: 0.3s;
+
+        h4 {
+          font-size: 1.1rem;
+          margin-bottom: 0.5rem;
+        }
+
+        p {
+          font-size: 0.9rem;
+          color: #bbb;
+        }
+
+        &:hover {
+          background: lighten(#1a1b25, 5%);
+        }
+      }
+    }
+  }
+
+  /* Couleurs spécifiques */
+  .agence .card h4 {
+    color: #3b82f6;
+  }
+
+  .formation .card h4 {
+    color: #a855f7;
+  }
+}
